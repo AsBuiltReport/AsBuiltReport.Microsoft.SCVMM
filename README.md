@@ -1,14 +1,14 @@
 <p align="center">
-    <a href="https://www.asbuiltreport.com/">
-        <img src="https://raw.githubusercontent.com/AsBuiltReport/.github/main/assets/repo-banners/AsBuiltReport.Microsoft.SCVMM.png" alt="AsBuiltReport.Microsoft.SCVMM" width="880"></a>
+    <a href="https://www.asbuiltreport.com/" alt="AsBuiltReport"></a>
+            <img src='https://avatars.githubusercontent.com/u/42958564' width="8%" height="8%" /></a>
 </p>
 <p align="center">
     <a href="https://www.powershellgallery.com/packages/AsBuiltReport.Microsoft.SCVMM/" alt="PowerShell Gallery Version">
-        <img src="https://img.shields.io/powershellgallery/v/AsBuiltReport.Microsoft.SCVMM.svg?color=1F5FD0" /></a>
+        <img src="https://img.shields.io/powershellgallery/v/AsBuiltReport.Microsoft.SCVMM.svg" /></a>
     <a href="https://www.powershellgallery.com/packages/AsBuiltReport.Microsoft.SCVMM/" alt="PS Gallery Downloads">
-        <img src="https://img.shields.io/powershellgallery/dt/AsBuiltReport.Microsoft.SCVMM.svg?color=012456" /></a>
+        <img src="https://img.shields.io/powershellgallery/dt/AsBuiltReport.Microsoft.SCVMM.svg" /></a>
     <a href="https://www.powershellgallery.com/packages/AsBuiltReport.Microsoft.SCVMM/" alt="PS Platform">
-        <img src="https://img.shields.io/powershellgallery/p/AsBuiltReport.Microsoft.SCVMM.svg?color=FFD02B" /></a>
+        <img src="https://img.shields.io/powershellgallery/p/AsBuiltReport.Microsoft.SCVMM.svg" /></a>
 </p>
 <p align="center">
     <a href="https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.SCVMM/graphs/commit-activity" alt="GitHub Last Commit">
@@ -16,7 +16,11 @@
     <a href="https://raw.githubusercontent.com/AsBuiltReport/AsBuiltReport.Microsoft.SCVMM/master/LICENSE" alt="GitHub License">
         <img src="https://img.shields.io/github/license/AsBuiltReport/AsBuiltReport.Microsoft.SCVMM.svg" /></a>
     <a href="https://github.com/AsBuiltReport/AsBuiltReport.Microsoft.SCVMM/graphs/contributors" alt="GitHub Contributors">
-        <img src="https://img.shields.io/github/contributors/AsBuiltReport/AsBuiltReport.Microsoft.SCVMM.svg?color=012456"/></a>
+        <img src="https://img.shields.io/github/contributors/AsBuiltReport/AsBuiltReport.Microsoft.SCVMM.svg"/></a>
+</p>
+<p align="center">
+    <a href="https://twitter.com/AsBuiltReport" alt="Twitter">
+            <img src="https://img.shields.io/twitter/follow/AsBuiltReport.svg?style=social"/></a>
 </p>
 <p align="center">
     <a href='https://ko-fi.com/B0B7DDGZ7' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://cdn.ko-fi.com/cdn/kofi1.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
@@ -24,23 +28,25 @@
 
 #### This project is community maintained and has no sponsorship from Microsoft, its employees or any of its affiliates.
 
+# Microsoft SCVMM As Built Report
+
 Microsoft SCVMM As Built Report is a PowerShell module which works in conjunction with [AsBuiltReport.Core](https://github.com/AsBuiltReport/AsBuiltReport.Core).
 
 [AsBuiltReport](https://github.com/AsBuiltReport/AsBuiltReport) is an open-sourced community project which utilizes PowerShell to produce as-built documentation in multiple document formats for multiple vendors and technologies.
 
 Please refer to the AsBuiltReport [website](https://www.asbuiltreport.com) for more detailed information about this project.
 
-# <img src="https://raw.githubusercontent.com/AsBuiltReport/.github/main/assets/section-icons/sample-reports.svg" alt="" width="28" height="28" align="top"> Sample Reports
+# :books: Sample Reports
 
 ## Sample Report - Custom Style 1
 
 Sample Microsoft SCVMM As Built report HTML file: [Sample Microsoft SCVMM As-Built Report.html](https://htmlpreview.github.io/?https://raw.githubusercontent.com/AsBuiltReport/AsBuiltReport.Microsoft.SCVMM/dev/Samples/Sample%20Microsoft%20SCVMM%20As%20Built%20Report.html "Sample Microsoft SCVMM As-Built Report")
 
-# <img src="https://raw.githubusercontent.com/AsBuiltReport/.github/main/assets/section-icons/getting-started.svg" alt="" width="28" height="28" align="top"> Getting Started
+# :beginner: Getting Started
 
 Below are the instructions on how to install, configure and generate a Microsoft SCVMM As Built report.
 
-## <img src="https://raw.githubusercontent.com/AsBuiltReport/.github/main/assets/section-icons/supported-versions.svg" alt="" width="24" height="24" align="top"> Supported Versions
+## :floppy_disk: Supported Versions
 <!-- ********** Update supported SCVMM versions ********** -->
 The Microsoft SCVMM As Built Report supports the following SCVMM Server versions;
 
@@ -55,25 +61,22 @@ This report is compatible with the following PowerShell versions;
 | :--------------------: | :----------: |
 |   :white_check_mark:   |     :x:      |
 
-## <img src="https://raw.githubusercontent.com/AsBuiltReport/.github/main/assets/section-icons/system-requirements.svg" alt="" width="24" height="24" align="top"> System Requirements
+## :wrench: System Requirements
 <!-- ********** Update system requirements ********** -->
 PowerShell 5.1 and the following PowerShell modules are required for generating a Microsoft SCVMM As Built report.
 
 - [AsBuiltReport.Microsoft.SCVMM Module](https://www.powershellgallery.com/packages/AsBuiltReport.Microsoft.SCVMM/)
 - [Hyper-V Module](https://docs.microsoft.com/en-us/powershell/module/hyper-v/?view=windowsserver2022-ps)
 - [FailoverClusters Module](https://learn.microsoft.com/en-us/powershell/module/failoverclusters/?view=windowsserver2022-ps)
-- [Diagrammer.Core Module](https://www.powershellgallery.com/packages/Diagrammer.Core/)
+- [AsBuiltReport.Diagram Module](https://www.powershellgallery.com/packages/AsBuiltReport.Diagram/)
+- [AsBuiltReport.Chart Module](https://www.powershellgallery.com/packages/AsBuiltReport.Chart/)
 
 
-### Linux & macOS
-
-This report does not support Linux or Mac due to the fact that the SCVMM modules are dependent on the .NET Framework. Until Microsoft migrates these modules to native PowerShell Core, only PowerShell >= 5.1.x will be supported on SCVMM.
-
-### <img src="https://raw.githubusercontent.com/AsBuiltReport/.github/main/assets/section-icons/required-privileges.svg" alt="" width="20" height="20" align="top"> Required Privileges
+### :closed_lock_with_key: Required Privileges
 
 A Microsoft SCVMM As Built Report can be generated with Administrator level role. Since this report relies extensively on the WinRM component, you should make sure that it is enabled and configured
 
-## <img src="https://raw.githubusercontent.com/AsBuiltReport/.github/main/assets/section-icons/module-installation.svg" alt="" width="24" height="24" align="top"> Module Installation
+## :package: Module Installation
 
 The installation of the modules will depend on the roles that are being served on the server to be documented.
 
@@ -106,7 +109,7 @@ If you are unable to use the PowerShell Gallery, you can still install the modul
 
 _Note: You are not limited to installing the module to those example paths, you can add a new entry to the environment variable PSModulePath if you want to use another path._
 
-## <img src="https://raw.githubusercontent.com/AsBuiltReport/.github/main/assets/section-icons/configuration.svg" alt="" width="24" height="24" align="top"> Configuration
+## :pencil2: Configuration
 
 The Microsoft SCVMM As Built Report utilizes a JSON file to allow configuration of report information, options, detail and healthchecks.
 
@@ -181,7 +184,7 @@ The table below outlines the default and maximum **InfoLevel** settings for each
 
 The **Healthcheck** schema is used to toggle health checks on or off.
 
-## <img src="https://raw.githubusercontent.com/AsBuiltReport/.github/main/assets/section-icons/examples.svg" alt="" width="24" height="24" align="top"> Examples
+## :computer: Examples
 
 There are a few examples listed below on running the AsBuiltReport script against a Microsoft Windows server target. Refer to the `README.md` file in the main AsBuiltReport project repository for more examples.
 
@@ -201,6 +204,6 @@ PS C:\> New-AsBuiltReport -Report Microsoft.SCVMM -Target 'scvmm-server-01v.cont
 PS C:\> New-AsBuiltReport -Report Microsoft.SCVMM -Target 'scvmm-server-01v.contoso.local' -Username 'administrator@contoso.local' -Password 'P@ssw0rd' -Format Html,Word -OutputFolderPath 'C:\Users\Jon\Documents' -SendEmail
 ```
 
-## <img src="https://raw.githubusercontent.com/AsBuiltReport/.github/main/assets/section-icons/known-issues.svg" alt="" width="24" height="24" align="top"> Known Issues
+## :x: Known Issues
 
 - Issues with WinRM when using the IP address instead of the "Fully Qualified Domain Name".

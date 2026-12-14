@@ -7,12 +7,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ##### This project is community maintained and has no sponsorship from Microsoft, its employees or any of its affiliates.
 
-## [0.1.2] - 2025-09-XX
+## [0.1.2] - 2026-12-14
 
 ### Added
 
+- Added support for charts and diagrams in the module manifest
+  - AsBuiltReport.Chart
+  - AsBuiltReport.Diagram
+- Added Pester tests
 
 ### Changed
+
+- Increased the module version to v0.1.2
+- Updated the AsBuiltReport.Core module requirement to v1.6.5
+- Updated GitHub Actions to the latest release
+- Migrated diagrams from Diagrammer.Core to the AsBuiltReport.Diagram module cmdlets
+- Updated the sample HTML report file
+- Updated the diagram logo icons
+- Updated Release.yml with the new module requirements
+
+### Removed
+
+- Removed Diagrammer.Core from the module manifest
 
 ## [0.1.1] - 2025-09-06
 
